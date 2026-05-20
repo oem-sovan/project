@@ -1,0 +1,201 @@
+li {
+  list-style-type: none;
+}
+a {
+  list-style: none;
+}
+.a {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  /* background-color: rgb(252, 0, 0); */
+  align-items: center;
+  border-radius: 50px;
+  position: sticky;
+  /* top: 10px; */
+  z-index: 2;
+}
+
+.a1 {
+  width: 70px;
+  margin-left: 7px;
+  margin: 5px;
+}
+.a1 > img {
+  width: 100%;
+}
+.a2 {
+  /* === */
+  width: 60px;
+  height: 60px;
+  background-color: rgba(231, 224, 224, 0.915);
+  border-radius: 50%;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+  transition: background-color 0.5s cubic-bezier(0.17, 0.67, 0.92, 0.49);
+  margin-right: 20px;
+  font-size: 45px;
+}
+.a3 {
+  overflow: hidden;
+  height: 0;
+  width: 100%;
+  margin: 0;
+  transition: 0.2s cubic-bezier(0.17, 0.67, 0.92, 0.49);
+  background-color: rgba(231, 224, 224, 0.915);
+  gap: 3px;
+  margin-right: 0;
+}
+
+.a3.aa3 {
+  /* height: 160px; */
+  height: auto; /* ✅ */
+  overflow: visible;
+  /* height: 145px; */
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+.a4 {
+  padding-left: 3%;
+  border-bottom: 1px solid black;
+  /* font-size: 18px; */
+}
+@media screen and (max-width: 767px) {
+  .a {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    min-height: 60px;
+    align-items: center;
+    border-radius: 0;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+  }
+
+  .a1 {
+    margin-right: auto;
+  }
+
+  .a2 {
+    margin-left: auto;
+  }
+
+  .a6 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(231, 224, 224, 0.915);
+    width: 100%;
+    padding: 0 15px;
+    box-sizing: border-box;
+  }
+
+  .a5 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+}
+@media screen and (min-width: 768px) {
+  .a {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    min-width: auto;
+    /* background-color: rgba(77, 67, 67, 0.286); */
+    align-items: center;
+    border-radius: transparent !important;
+    position: sticky;
+    top: 10;
+    z-index: 2;
+    margin-top: 1%;
+    /* margin: 10%; */
+    /* margin-left: 20px;
+    margin-right: 740px; */
+    /* padding-right: 20px; */
+  }
+  .a5 {
+    background-color: rgba(231, 224, 224, 0.915);
+    width: 76%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 20px;
+  }
+  .a2 {
+    display: none;
+  }
+  .a3.aa3 {
+    gap: 30px;
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    height: auto;
+    padding: 0;
+    background-color: transparent;
+    margin-right: 15px;
+  }
+  .a4 {
+    padding-left: 0;
+    border-bottom: transparent;
+    font-size: 20px;
+  }
+}
+body {
+  padding: 0;
+  margin: 0;
+}
+.a10 {
+  background-image: url("./img/tractor-working-green-field_23-2151983626.avif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+}
+.a7 {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  color: aliceblue;
+}
+.a8 {
+  font-size: 40px;
+  color: aliceblue;
+}
+.a9 {
+  font-size: 80px;
+  color: aliceblue;
+}
+.p11 {
+  font-size: 10px;
+}
+.a11 {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.a11 > button {
+  padding: 10px 20px;
+  font-size: 36px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background-color: rgba(68, 66, 66, 0.707);
+  color: white;
+  transition: background-color 0.3s ease;
+}
+/* ==================================
+========================================== */
